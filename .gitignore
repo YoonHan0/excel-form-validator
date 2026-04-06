@@ -1,0 +1,24 @@
+# 의존성 디렉토리
+node_modules/
+client/node_modules/
+
+# 빌드 결과물
+client/dist/
+
+# 업로드된 파일
+server/uploads/*
+!server/uploads/.gitkeep
+
+# 런타임 데이터 (실사용 시 실제 데이터 포함되므로 git 제외)
+server/data/templates.json
+
+# 환경 설정
+.env
+.env.local
+
+# macOS
+.DS_Store
+
+# 로그
+*.log
+npm-debug.log*
